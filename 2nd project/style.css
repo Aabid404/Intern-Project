@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  min-width: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(#78d8c1, #db8e8e);
+}
+
+.container {
+  position: relative;
+  height: 450px;
+  max-width: 360px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  border: 2px solid rgb(93, 11, 11);
+  border-radius: 10px;
+  flex-wrap: wrap;
+
+}
+
+.container img {
+  max-height: 250px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.card {
+  height: 200px;
+  padding: 10px;
+}
+
+.card h3 {
+  text-transform: capitalize;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 24px;
+  color: rgb(93, 11, 11);
+}
+
+.card p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.card b {
+  font-size: 20px;
+}
+
+.card span {
+  margin-left: 50%;
+  font-size: 40px;
+  color: rgb(128, 55, 55);
+  transition: ease-in 0.2s;
+}
+
+.card span:hover {
+  color: rgb(120, 8, 8);
+  cursor: pointer;
+}
+
+.card button {
+  font-weight: 500;
+  font-size: 25px;
+  margin-top: 20px;
+  margin-left: 14%;
+  border-radius: 20px;
+  width: 250px;
+  height: 35px;
+  background: rgb(128, 55, 55);
+  color: azure;
+}
+
+.card button:hover {
+  background: rgb(92, 20, 20);
+  cursor: pointer;
+}
